@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you reference this preview, please cite it as below."
+title: "Recalla CARE Engine — Public Technical Preview"
+abstract: "A prototype-stage cognitive biomarker framework that turns short voice check-ins into longitudinal signals across speech, language, memory, and engagement. Synthetic data only; not for diagnosis."
+authors:
+  - name: "Recalla"
+version: "0.2.0"
+date-released: "2026-06-28"
+url: "https://recalla.app"
+keywords:
+  - digital biomarkers
+  - voice
+  - cognitive health
+  - responsible AI

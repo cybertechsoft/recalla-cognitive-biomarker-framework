@@ -1,0 +1,62 @@
+[
+  {
+    "participant_id": "SYN-001",
+    "latest_checkin_date": "2026-06-15",
+    "care_score": 74.4,
+    "trend_status": "stable",
+    "review_flag": false,
+    "subscores": {
+      "speech": 73.8,
+      "language": 74.3,
+      "memory": 75.0,
+      "engagement": 74.4
+    },
+    "summary": "Participant SYN-001 has a current illustrative CARE Score of 74.4. The trend status is stable. Speech, language, memory, and engagement signals remain within the expected synthetic baseline range. This output is for demonstration only and is not a clinical interpretation.",
+    "baseline_mean": 75.6,
+    "deviation_sd": -0.9,
+    "provenance": {
+      "engine_version": "0.2.0",
+      "feature_set_version": "preview-1"
+    }
+  },
+  {
+    "participant_id": "SYN-002",
+    "latest_checkin_date": "2026-06-15",
+    "care_score": 74.0,
+    "trend_status": "watch",
+    "review_flag": false,
+    "subscores": {
+      "speech": 74.9,
+      "language": 75.2,
+      "memory": 73.5,
+      "engagement": 72.4
+    },
+    "summary": "Participant SYN-002 has a current illustrative CARE Score of 74.0. The trend status is watch. Speech, language, memory, and engagement signals remain within the expected synthetic baseline range. This output is for demonstration only and is not a clinical interpretation.",
+    "baseline_mean": 80.8,
+    "deviation_sd": -5.18,
+    "provenance": {
+      "engine_version": "0.2.0",
+      "feature_set_version": "preview-1"
+    }
+  },
+  {
+    "participant_id": "SYN-003",
+    "latest_checkin_date": "2026-06-15",
+    "care_score": 65.7,
+    "trend_status": "review suggested",
+    "review_flag": true,
+    "subscores": {
+      "speech": 66.8,
+      "language": 65.4,
+      "memory": 64.8,
+      "engagement": 65.9
+    },
+    "summary": "Participant SYN-003 has a current illustrative CARE Score of 65.7. The synthetic trend suggests a change from baseline. In a real-world setting, this would require human review and appropriate clinical context. This is not a diagnosis.",
+    "baseline_mean": 78.2,
+    "deviation_sd": -11.43,
+    "provenance": {
+      "engine_version": "0.2.0",
+      "feature_set_version": "preview-1"
+    }
+  }
+]
